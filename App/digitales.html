@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Trabajos Digitales - Soy Art</title>
+  <style>
+    .header-box {
+  background: rgba(220, 220, 220, 0.9);
+  border: 2px solid #bbb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: inline-block;
+  text-align: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.logo-container img {
+  height: 60px;
+  width: auto;
+}
+
+.header-box h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #111;
+  animation: fadeZoom 2s ease-in-out infinite alternate;
+}
+
+.header-box p {
+  margin-top: 0.8rem;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(rgba(50, 50, 50, 0.7), rgba(30, 30, 30, 0.7)), 
+                  url('Imagenes/fondo.png') no-repeat center/cover;
+      color: #333;
+    }
+    header {
+      color: white;
+      text-align: center;
+      padding: 3rem 2rem;
+    }
+    @keyframes fadeZoom {
+      from { transform: scale(1); opacity: 0.8; }
+      to { transform: scale(1.05); opacity: 1; }
+    }
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: rgba(240,240,240,0.95);
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+      padding: 0.5rem;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: scale(1.05); }
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      cursor: pointer;
+      border: 3px solid #d63384;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 2rem;
+      background: linear-gradient(145deg, #d63384, #a61e5c);
+      color: white;
+      padding: 0.8rem 1.4rem;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover { background: linear-gradient(145deg, #e85d9c, #a61e5c); }
+    footer {
+      text-align: center;
+      background: #111;
+      color: white;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #e85d9c;
+      margin: 0 0.5rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    /* Lightbox carrusel */
+    #lightbox {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.9);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 999;
+      flex-direction: column;
+    }
+    #lightbox img {
+      max-width: 90%;
+      max-height: 80%;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+      animation: fadeIn 0.4s ease-in-out;
+    }
+    .controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+      max-width: 90%;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+    .arrow {
+      font-size: 2.5rem;
+      color: white;
+      cursor: pointer;
+      user-select: none;
+      transition: 0.3s;
+      padding: 0.5rem 1rem;
+      background: rgba(0,0,0,0.5);
+      border-radius: 50%;
+    }
+    .arrow:hover { background: rgba(214, 51, 132, 0.9); }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    /* Caja del logo + título */
+    .header-box {
+      background: rgba(220, 220, 220, 0.9);
+      border: 2px solid #bbb;
+      border-radius: 12px;
+      padding: 1.5rem;
+      display: inline-block;
+      text-align: center;
+    }
+    .logo-container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+    }
+    .logo-container img {
+      height: 60px;
+      width: auto;
+    }
+    .header-box h1 {
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: #111;
+      animation: fadeZoom 2s ease-in-out infinite alternate;
+    }
+    .header-box p {
+      margin-top: 0.8rem;
+      font-size: 1.1rem;
+      color: #444;
+    }
+  </style>
+</head>
+<link rel="icon" type="image/png" href="Imagenes/icon.png">
+<body>
+  <header>
+    <div class="header-box">
+      <div class="logo-container">
+        <img src="Imagenes/logo.png" alt="Logo Soy Art">
+        <h1>Catálogo de Trabajos Digitales y Manuales</h1>
+      </div>
+      <p>Creatividad hecha realidad: diseños, manualidades y proyectos personalizados.</p>
+    </div>
+  </header>
+
+  <div class="container">
+    <h2 style="color:#d63384;">Galería de Trabajos</h2>
+    <div class="catalogo" id="galeria"></div>
+
+    <div style="text-align: center;">
+      <a class="btn" href="https://wa.me/message/JQ7T5ETP7BBHH1" target="_blank">Solicita tu trabajo</a>
+    </div>
+  </div>
+
+  <footer>
+    <p><a href="index.html">← Volver a la página principal</a></p>
+    <p>&copy; 2025 Soy Art - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox">
+    <div class="controls">
+      <span class="arrow" id="prev">&#10094;</span>
+      <span class="arrow" id="next">&#10095;</span>
+    </div>
+    <img src="" alt="Vista ampliada">
+  </div>
+
+  <script>
+    const galeria = document.getElementById("galeria");
+    const totalImagenes = 12; 
+    let currentIndex = 0;
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImg = lightbox.querySelector("img");
+
+    for (let i = 1; i <= totalImagenes; i++) {
+      const card = document.createElement("div");
+      card.classList.add("card");
+
+      const img = document.createElement("img");
+      img.src = `Imagenes/digital${i}.jpg`;
+      img.alt = `Trabajo digital ${i}`;
+      img.dataset.index = i - 1;
+
+      img.addEventListener("click", () => {
+        currentIndex = parseInt(img.dataset.index);
+        mostrarImagen();
+      });
+
+      card.appendChild(img);
+      galeria.appendChild(card);
+    }
+
+    function mostrarImagen() {
+      lightbox.style.display = "flex";
+      lightboxImg.src = `imagenes/digital${currentIndex + 1}.jpg`;
+    }
+
+    document.getElementById("next").addEventListener("click", () => {
+      currentIndex = (currentIndex + 1) % totalImagenes;
+      mostrarImagen();
+    });
+
+    document.getElementById("prev").addEventListener("click", () => {
+      currentIndex = (currentIndex - 1 + totalImagenes) % totalImagenes;
+      mostrarImagen();
+    });
+
+    lightbox.addEventListener("click", (e) => {
+      if (e.target === lightbox) {
+        lightbox.style.display = "none";
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (lightbox.style.display === "flex") {
+        if (e.key === "ArrowRight") {
+          currentIndex = (currentIndex + 1) % totalImagenes;
+          mostrarImagen();
+        } else if (e.key === "ArrowLeft") {
+          currentIndex = (currentIndex - 1 + totalImagenes) % totalImagenes;
+          mostrarImagen();
+        } else if (e.key === "Escape") {
+          lightbox.style.display = "none";
+        }
+      }
+    });
+  </script>
+</body>
+</html>

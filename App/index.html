@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soy Arte - Servicios</title>
+  <style>
+    .header-box {
+  background: rgba(220, 220, 220, 0.9);
+  border: 2px solid #bbb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: inline-block;
+  text-align: center;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.logo-container img {
+  height: 60px;
+  width: auto;
+}
+
+.header-box h1 {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #111;
+  animation: fadeZoom 2s ease-in-out infinite alternate;
+}
+
+.header-box p {
+  margin-top: 0.8rem;
+  font-size: 1.1rem;
+  color: #444;
+}
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      color: #333;
+      background: linear-gradient(rgba(50, 50, 50, 0.7), rgba(30, 30, 30, 0.7)), 
+                  url('Imagenes/fondo.png') no-repeat center/cover;
+    }
+    header {
+      text-align: center;
+      padding: 4rem 2rem;
+      color: white;
+    }
+    header h1 {
+      font-size: 4rem;
+      font-weight: 900;
+      color: #111;
+      animation: fadeZoom 2s ease-in-out infinite alternate;
+    }
+    @keyframes fadeZoom {
+      from { transform: scale(1); opacity: 0.8; }
+      to { transform: scale(1.05); opacity: 1; }
+    }
+    header p {
+      margin-top: 1rem;
+      font-size: 1.2rem;
+      font-weight: 500;
+      color: #eee;
+    }
+    nav {
+      text-align: center;
+      margin: 1.5rem 0;
+    }
+    nav a {
+      display: inline-block;
+      margin: 0 1rem;
+      padding: 0.7rem 1.2rem;
+      text-decoration: none;
+      font-weight: bold;
+      color: #fff;
+      background: linear-gradient(145deg, #d63384, #a61e5c);
+      border-radius: 8px;
+      box-shadow: 3px 3px 8px rgba(0,0,0,0.2);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    nav a:hover {
+      transform: translateY(-3px);
+      box-shadow: 4px 4px 10px rgba(0,0,0,0.3);
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .card {
+      background: rgba(240, 240, 240, 0.95);
+      padding: 1.5rem;
+      margin: 1.5rem 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .card h2 {
+      color: #d63384;
+    }
+    .btn {
+      display: inline-block;
+      background: linear-gradient(145deg, #d63384, #a61e5c);
+      color: white;
+      padding: 0.8rem 1.2rem;
+      margin-top: 1rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: linear-gradient(145deg, #e85d9c, #a61e5c);
+    }
+    footer {
+      text-align: center;
+      background: #111;
+      color: white;
+      padding: 1.5rem;
+      margin-top: 2rem;
+    }
+    footer a {
+      color: #e85d9c;
+      margin: 0 0.5rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Panel oculto */
+    #panel-digitales {
+      display: none;
+      margin-top: 1rem;
+      padding: 1rem;
+      background: rgba(220, 220, 220, 0.95);
+      border-radius: 10px;
+    }
+    #panel-digitales ul {
+      list-style: none;
+      padding: 0;
+    }
+    #panel-digitales ul li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #ccc;
+    }
+    .logo-container {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centra el conjunto en el header */
+  gap: 1rem; /* espacio entre logo y texto */
+}
+
+.logo-container img {
+  height: 60px; /* ajusta el tamaño del logo */
+  width: auto;
+}
+
+  </style>
+</head>
+<link rel="icon" type="image/png" href="Imagenes/icon.png">
+<body>
+  <header>
+  <div class="header-box">
+    <div class="logo-container">
+      <img src="Imagenes/logo.png" alt="Logo Soy Art">
+      <h1>Soy Arte</h1>
+    </div>
+    <p>Creatividad en Redes, Uñas, Manualidades y más</p>
+  </div>
+</header>
+
+
+
+  <nav>
+    <a href="#community">Community Manager</a>
+    <a href="#manicurista">Manicurista</a>
+    <a href="#manuales">Trabajos Digitales y Manuales</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <div class="container">
+    <div id="community" class="card">
+      <h2>Servicios como Community Manager</h2>
+      <p>Gestión de redes sociales, creación de contenido, estrategias digitales y asesorías.</p>
+      <a class="btn" href="Documentos/tarjeta.pdf" target="_blank">Ver Tarjeta de Presentación</a>
+      <a class="btn" href="https://wa.me/message/JQ7T5ETP7BBHH1" target="_blank">Escríbeme en WhatsApp</a>
+    </div>
+
+    <div id="manicurista" class="card">
+      <h2>Servicios como Técnico Manicurista</h2>
+      <p>Manicure, pedicure, diseños personalizados y más.</p>
+      <a class="btn" href="manicurista.html">Ver catálogo</a>
+    </div>
+
+    <div id="manuales" class="card">
+      <h2>Trabajos Digitales y Manuales</h2>
+      <p>Realización de ensayos, láminas educativas, manualidades, proyectos creativos y personalizados.</p>
+      <a class="btn" href="#" onclick="togglePanel()">Ver lista aquí</a>
+      <a class="btn" href="digitales.html">Ir al catálogo</a>
+
+      <div id="panel-digitales">
+        <ul>
+          <li>Ensayos y trabajos académicos en Word, PDF y otras herramientas</li>
+          <li>Diapositivas en PowerPoint o Canvas</li>
+          <li>Curiculum</li>
+          <li>Diseños digitales personalizados</li>
+          <li>Proyectos creativos</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <footer id="contacto">
+    <p>&copy; 2025 Soy Arte - Todos los derechos reservados</p>
+    <p>
+      <a href="https://wa.me/message/JQ7T5ETP7BBHH1" target="_blank">WhatsApp</a> | 
+      <a href="https://www.instagram.com/vale_ale1506/" target="_blank">Instagram</a> | 
+    </p>
+  </footer>
+
+  <script>
+    function togglePanel() {
+      const panel = document.getElementById("panel-digitales");
+      panel.style.display = panel.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
